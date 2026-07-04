@@ -22,11 +22,11 @@ export default function About() {
 
           <p>
             I am a passionate Software Engineer pursuing a B.E. in Information Technology
-            with a CGPA of <span className="text-purple-400 font-semibold">9.25</span> (Expected Graduation: May 2026).
+            with a CGPA of <span className="text-purple-400 font-semibold">9.25</span> (Graduation Year: 2026).
           </p>
 
           <p>
-            I specialize in MERN stack development and build scalable,
+            I specialize in MERN stack and Mobile Application development and build scalable,
             real-world web applications.
           </p>
 

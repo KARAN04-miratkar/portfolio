@@ -8,7 +8,7 @@ const projects = [
       "AI-based lead generation system using Firecrawl and Google Cloud to extract and filter high-quality leads automatically.",
     tech: "Python, AI, Firecrawl, Google Cloud",
     image: "/projects/leadradar.png",
-    github: "https://github.com/yourusername/leadradar",
+    github: "https://github.com/KARAN04-miratkar/lead_radar_ai",
   },
   {
     title: "Restaurant Booking App",
